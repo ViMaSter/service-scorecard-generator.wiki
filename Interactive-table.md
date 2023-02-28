@@ -140,6 +140,7 @@ Due to [limited HTML support inside Azure](https://learn.microsoft.com/en-us/azu
                 filterContainer.style.lineHeight = "2rem";
                 filterContainer.style.backgroundColor = "var(--background-color,rgba(255, 255, 255, 1))";
                 filterContainer.style.padding = "1em";
+                filterContainer.style.zIndex = "100";
 
                 const closeButton = document.createElement("button");
                 closeButton.className = "wh-edit-btn bolt-button enabled bolt-focus-treatment";
