@@ -16,7 +16,7 @@ Due to [limited HTML support inside Azure](https://learn.microsoft.com/en-us/azu
         return text.replace(/( ↓| ↑|☰| ?)/g, "");
     };
 
-    const table = document.querySelector("table#service-scoreboard");
+    const table = document.querySelector("table#service-scorecard");
     const storage = (() => {
         const findHeaderRow = () => {
             return Array.from(table.querySelectorAll("tr")).find(row => {
@@ -138,6 +138,8 @@ Due to [limited HTML support inside Azure](https://learn.microsoft.com/en-us/azu
                 filterContainer.style.display = "flex";
                 filterContainer.style.flexDirection = "column";
                 filterContainer.style.lineHeight = "2rem";
+                filterContainer.style.backgroundColor = "var(--background-color,rgba(255, 255, 255, 1))";
+                filterContainer.style.padding = "1em";
 
                 const closeButton = document.createElement("button");
                 closeButton.className = "wh-edit-btn bolt-button enabled bolt-focus-treatment";
